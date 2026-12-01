@@ -1,0 +1,225 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Registration Form - RUET</title>
+</head>
+<body>
+
+    <h2 align="center">RAJSHAHI UNIVERSITY OF ENGINEERING & TECHNOLOGY</h2>
+    <p align="center">"Heaven's Light is Our Guide"</p>
+    <h3 align="center">Course Registration/Course Adjustment Form</h3>
+    <h3 align="center">Department of Electronics & Telecommunication Engineering</h3>
+
+    <hr>
+
+    <form action="#" method="post">
+
+        <h3>Student Information</h3>
+
+        <p>
+            Full Name:
+            <input type="text" name="fullname" required>
+        </p>
+
+        <p>
+            Roll No:
+            <input type="text" name="roll" maxlength="7" required>
+        </p>
+
+        <p>
+            Registration No:
+            <input type="text" name="registration_no" required>
+        </p>
+
+        <p>
+            Email:
+            <input type="email" name="email" required>
+        </p>
+
+        <p>
+            Mobile Number:
+            <input type="tel" name="mobile" required>
+        </p>
+
+        <p>
+            Gender:
+            <input type="radio" name="gender" value="Male" required> Male
+            <input type="radio" name="gender" value="Female"> Female
+            <input type="radio" name="gender" value="Other"> Other
+        </p>
+
+        <p>
+            Date:
+            <input type="date" name="date" required>
+        </p>
+
+        <p>
+            Academic Session:
+            <input type="text" name="session" placeholder="2023-2024">
+        </p>
+
+        <p>
+            Semester:
+            <input type="text" name="semester" placeholder="3rd / ODD">
+        </p>
+
+        <p>
+            Registration Type:
+            <input type="radio" name="reg_type" value="Regular" required> Regular
+            <input type="radio" name="reg_type" value="Backlog"> Backlog/Improvement
+        </p>
+
+        <hr>
+
+        <h3>Course Selection</h3>
+
+        <table border="1" width="100%" cellpadding="8">
+
+            <caption>
+                <b>Courses to be Registered in This Semester</b>
+            </caption>
+
+            <thead>
+                <tr>
+                    <th>Serial No.</th>
+                    <th>Course Code</th>
+                    <th>Course Name</th>
+                    <th>Credit</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+                <tr>
+                    <td align="center">1</td>
+                    <td><input type="text" name="code1"></td>
+                    <td><input type="text" name="course1"></td>
+                    <td><input type="number" name="credit1" step="0.25"></td>
+                </tr>
+
+                <tr>
+                    <td align="center">2</td>
+                    <td><input type="text" name="code2"></td>
+                    <td><input type="text" name="course2"></td>
+                    <td><input type="number" name="credit2" step="0.25"></td>
+                </tr>
+
+                <tr>
+                    <td align="center">3</td>
+                    <td><input type="text" name="code3"></td>
+                    <td><input type="text" name="course3"></td>
+                    <td><input type="number" name="credit3" step="0.25"></td>
+                </tr>
+
+                <tr>
+                    <td align="center">4</td>
+                    <td><input type="text" name="code4"></td>
+                    <td><input type="text" name="course4"></td>
+                    <td><input type="number" name="credit4" step="0.25"></td>
+                </tr>
+
+                <tr>
+                    <td align="center">5</td>
+                    <td><input type="text" name="code5"></td>
+                    <td><input type="text" name="course5"></td>
+                    <td><input type="number" name="credit5" step="0.25"></td>
+                </tr>
+
+                <tr>
+                    <td align="center">6</td>
+                    <td><input type="text" name="code6"></td>
+                    <td><input type="text" name="course6"></td>
+                    <td><input type="number" name="credit6" step="0.25"></td>
+                </tr>
+
+                <tr>
+                    <td align="center">7</td>
+                    <td><input type="text" name="code7"></td>
+                    <td><input type="text" name="course7"></td>
+                    <td><input type="number" name="credit7" step="0.25"></td>
+                </tr>
+
+                <tr>
+                    <td align="center">8</td>
+                    <td><input type="text" name="code8"></td>
+                    <td><input type="text" name="course8"></td>
+                    <td><input type="number" name="credit8" step="0.25"></td>
+                </tr>
+
+                <tr>
+                    <td align="center">9</td>
+                    <td><input type="text" name="code9"></td>
+                    <td><input type="text" name="course9"></td>
+                    <td><input type="number" name="credit9" step="0.25"></td>
+                </tr>
+
+                <tr>
+                    <td align="center">10</td>
+                    <td><input type="text" name="code10"></td>
+                    <td><input type="text" name="course10"></td>
+                    <td><input type="number" name="credit10" step="0.25"></td>
+                </tr>
+
+                <tr>
+                    <td align="center">11</td>
+                    <td><input type="text" name="code11"></td>
+                    <td><input type="text" name="course11"></td>
+                    <td><input type="number" name="credit11" step="0.25"></td>
+                </tr>
+
+                <tr>
+                    <td align="center">12</td>
+                    <td><input type="text" name="code12"></td>
+                    <td><input type="text" name="course12"></td>
+                    <td><input type="number" name="credit12" step="0.25"></td>
+                </tr>
+
+            </tbody>
+
+            <tfoot>
+                <tr>
+                    <td colspan="3" align="right">
+                        <b>Total Credit</b>
+                    </td>
+                    <td></td>
+                </tr>
+            </tfoot>
+
+        </table>
+
+        <br>
+
+        <h3>Adviser's Comment (if any)</h3>
+
+        <p>
+            <textarea name="comment" rows="3" cols="70"></textarea>
+        </p>
+
+        <br><br>
+
+        <table width="100%">
+            <tr>
+                <td align="left">
+                    Signature of the Student
+                </td>
+                <td align="right">
+                    Signature of the Adviser
+                </td>
+            </tr>
+        </table>
+
+        <br><br>
+
+        <p align="center">
+            <input type="submit" value="Submit Form">
+            <input type="reset" value="Reset Form">
+            <input type="button" value="Print Form" onclick="window.print()">
+        </p>
+
+    </form>
+
+</body>
+</html>
