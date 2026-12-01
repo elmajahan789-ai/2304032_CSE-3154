@@ -1,0 +1,344 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class Routine - ODD Semester (23 Series)</title>
+
+    <style>
+        body {
+            font-family: "Times New Roman", Times, serif;
+            margin: 20px;
+            background-color: white;
+            color: black;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 15px;
+        }
+
+        .header h1 {
+            font-size: 24px;
+            margin: 0;
+        }
+
+        .header h2 {
+            font-size: 18px;
+            font-weight: normal;
+            margin: 4px 0;
+        }
+
+        .header h3 {
+            font-size: 18px;
+            margin: 4px 0 15px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            table-layout: fixed;
+            text-align: center;
+            font-size: 12px;
+        }
+
+        th, td {
+            border: 1px solid black;
+            padding: 6px 4px;
+            vertical-align: middle;
+            overflow-wrap: break-word;
+        }
+
+        thead th {
+            font-weight: bold;
+        }
+
+        thead th span {
+            display: block;
+            font-size: 10px;
+            font-weight: normal;
+            margin-top: 2px;
+        }
+
+        .day-col {
+            font-size: 13px;
+            font-weight: bold;
+        }
+
+        .theory, .lab, .empty {
+            background-color: white;
+            color: black;
+        }
+
+        .course-title {
+            font-weight: bold;
+            display: block;
+            margin-bottom: 2px;
+        }
+
+        .legend {
+            margin-top: 15px;
+            display: flex;
+            gap: 15px;
+        }
+
+        .legend-item {
+            border: 1px solid black;
+            padding: 5px 25px;
+            font-weight: bold;
+            font-size: 13px;
+        }
+
+        @media screen and (max-width: 900px) {
+            .table-container {
+                overflow-x: auto;
+            }
+
+            table {
+                min-width: 1000px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="header">
+        <h1>Rajshahi University of Engineering &amp; Technology</h1>
+        <h2>Department of Electronics &amp; Telecommunication Engineering</h2>
+        <h3>Class Routine – ODD Semester (23 Series)</h3>
+    </div>
+
+    <div class="table-container">
+        <table>
+            <thead>
+                <tr>
+                    <th>DAY</th>
+                    <th>1st <span>8:00 – 8:50</span></th>
+                    <th>2nd <span>8:50 – 9:40</span></th>
+                    <th>3rd <span>9:40 – 10:30</span></th>
+                    <th>4th <span>10:50 – 11:40</span></th>
+                    <th>5th <span>11:40 – 12:30</span></th>
+                    <th>6th <span>12:30 – 1:20</span></th>
+                    <th>7th <span>2:30 – 3:20</span></th>
+                    <th>8th <span>3:20 – 4:10</span></th>
+                    <th>9th <span>4:10 – 5:00</span></th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+                <!-- SATURDAY -->
+                <tr>
+                    <td class="day-col">SATURDAY</td>
+
+                    <td colspan="3" class="lab">
+                        <span class="course-title">Communication Lab</span>
+                        ETE 3112<br>
+                        Sharaf Tasnim
+                    </td>
+
+                    <td class="theory">
+                        <span class="course-title">
+                            ETE 3115<br>
+                            (Numerical Methods in Engineering)
+                        </span>
+                        R301<br>
+                        Hasan Sarker
+                    </td>
+
+                    <td class="theory">
+                        <span class="course-title">
+                            ETE 3117<br>
+                            (Control System)
+                        </span>
+                        R301<br>
+                        Farzana Akter
+                    </td>
+
+                    <td class="theory">
+                        <span class="course-title">
+                            ETE 3113<br>
+                            (Microwave Engineering)
+                        </span>
+                        R301<br>
+                        Dr. Md. Yeakub Ali / Sharaf Tasnim
+                    </td>
+
+                    <td colspan="3" class="lab">
+                        <span class="course-title">Antenna Lab</span>
+                        ETE 3114<br>
+                        Dr. Md. Yeakub Ali
+                    </td>
+                </tr>
+
+                <!-- SUNDAY -->
+                <tr>
+                    <td class="day-col">SUNDAY</td>
+
+                    <td class="theory">
+                        <span class="course-title">
+                            ETE 3113<br>
+                            (Microwave Engineering)
+                        </span>
+                        R302<br>
+                        Dr. Md. Yeakub Ali / Sharaf Tasnim
+                    </td>
+
+                    <td class="theory">
+                        <span class="course-title">
+                            EEE 3153<br>
+                            (Power System)
+                        </span>
+                        R302<br>
+                        Md. Mahmudul Hasan
+                    </td>
+
+                    <td class="theory">
+                        <span class="course-title">
+                            ETE 3111<br>
+                            (Digital Communication)
+                        </span>
+                        R302<br>
+                        Sharaf Tasnim
+                    </td>
+
+                    <td colspan="3" class="lab">
+                        <span class="course-title">Computer Lab / DSP Lab</span>
+                        ETE 3116 / ETE 3118<br>
+                        Hasan Sarker / Farzana Akter
+                    </td>
+
+                    <td colspan="3" class="empty"></td>
+                </tr>
+
+                <!-- MONDAY -->
+                <tr>
+                    <td class="day-col">MONDAY</td>
+
+                    <td colspan="3" class="empty"></td>
+
+                    <td class="theory">
+                        <span class="course-title">
+                            ETE 3111<br>
+                            (Digital Communication)
+                        </span>
+                        R302<br>
+                        Sharaf Tasnim
+                    </td>
+
+                    <td class="theory">
+                        <span class="course-title">
+                            ETE 3115<br>
+                            (Numerical Methods in Engineering)
+                        </span>
+                        R302<br>
+                        Hasan Sarker
+                    </td>
+
+                    <td class="theory">
+                        <span class="course-title">
+                            EEE 3153<br>
+                            (Power System)
+                        </span>
+                        R302<br>
+                        Md. Mahmudul Hasan
+                    </td>
+
+                    <td colspan="3" class="empty"></td>
+                </tr>
+
+                <!-- TUESDAY -->
+                <tr>
+                    <td class="day-col">TUESDAY</td>
+
+                    <td colspan="3" class="empty"></td>
+
+                    <td class="theory">
+                        <span class="course-title">
+                            ETE 3115<br>
+                            (Numerical Methods in Engineering)
+                        </span>
+                        R304<br>
+                        Hasan Sarker
+                    </td>
+
+                    <td class="theory">
+                        <span class="course-title">
+                            ETE 3111<br>
+                            (Digital Communication)
+                        </span>
+                        R304<br>
+                        Sharaf Tasnim
+                    </td>
+
+                    <td class="theory">
+                        <span class="course-title">
+                            ETE 3117<br>
+                            (Control System)
+                        </span>
+                        R304<br>
+                        Farzana Akter
+                    </td>
+
+                    <td colspan="3" class="lab">
+                        <span class="course-title">Computer Lab</span>
+                        CSE 3154<br>
+                        (Web Programming)<br>
+                        Md. Rakibul Islam
+                    </td>
+                </tr>
+
+                <!-- WEDNESDAY -->
+                <tr>
+                    <td class="day-col">WEDNESDAY</td>
+
+                    <td colspan="3" class="lab">
+                        <span class="course-title">DSP Lab</span>
+                        EEE 3154<br>
+                        Md. Mahmudul Hasan
+                    </td>
+
+                    <td class="theory">
+                        <span class="course-title">
+                            ETE 3117<br>
+                            (Control System)
+                        </span>
+                        R303<br>
+                        Farzana Akter
+                    </td>
+
+                    <td class="theory">
+                        <span class="course-title">
+                            EEE 3153<br>
+                            (Power System)
+                        </span>
+                        R303<br>
+                        Md. Mahmudul Hasan
+                    </td>
+
+                    <td class="theory">
+                        <span class="course-title">
+                            ETE 3113<br>
+                            (Microwave Engineering)
+                        </span>
+                        R303<br>
+                        Dr. Md. Yeakub Ali / Sharaf Tasnim
+                    </td>
+
+                    <td colspan="3" class="empty"></td>
+                </tr>
+
+            </tbody>
+        </table>
+    </div>
+
+    <!-- LEGEND -->
+    <div class="legend">
+        <div class="legend-item">Theory Class</div>
+        <div class="legend-item">Lab Class</div>
+    </div>
+
+</body>
+</html>
